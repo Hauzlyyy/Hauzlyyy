@@ -3,7 +3,10 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:BAE6FD,50:38BDF8,100:0369A1&height=220&section=header&text=Ega%20Maulana&fontSize=48&fontColor=FFFFFF&fontAlignY=35&desc=HAUZLYYY%20%7C%20INFORMATICS%20STUDENT&descSize=17&descAlignY=56&animation=fadeIn" alt="Ega Maulana — Hauzlyyy" />
   <h2>Hi there! I'm Ega Maulana Arda Saputra 👋</h2>
   <a href="https://github.com/DenverCoder1/readme-typing-svg">
-    <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=60&lines=Informatics+Student;Aspiring+AI+%2F+ML+Engineer;Data+Science+%26+Data+Engineering;Computer+Vision+%26+Cybersecurity;Full-Stack+Development+Enthusiast" alt="Animated career interests" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=60&amp;lines=Informatics+Student;Aspiring+AI+%2F+ML+Engineer;Data+Science+%26+Data+Engineering;Computer+Vision+%26+Cybersecurity;Full-Stack+Development+Enthusiast" />
+      <img width="100%" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=2800&amp;pause=1000&amp;color=0369A1&amp;center=true&amp;vCenter=true&amp;width=700&amp;height=60&amp;lines=Informatics+Student;Aspiring+AI+%2F+ML+Engineer;Data+Science+%26+Data+Engineering;Computer+Vision+%26+Cybersecurity;Full-Stack+Development+Enthusiast" alt="Animated career interests" />
+    </picture>
   </a>
   <p>Building intelligent systems, exploring data, and creating meaningful digital experiences.</p>
   <a href="https://ega-portfolio.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-0284C7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
@@ -45,6 +48,11 @@ I'm an Informatics student at **Universitas Teknologi Yogyakarta (UTY)**, Indone
 <img src="https://img.shields.io/badge/scikit--learn-0284C7?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
 <img src="https://img.shields.io/badge/Jupyter-0369A1?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 
+**Computer Vision**
+
+<img src="https://img.shields.io/badge/OpenCV-0369A1?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+<img src="https://img.shields.io/badge/scikit--image-0284C7?style=for-the-badge" alt="scikit-image" />
+
 **Development Tools**
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu,netlify&theme=light" alt="Git, GitHub, VS Code, Linux, Ubuntu, Netlify" />
@@ -59,6 +67,7 @@ I'm an Informatics student at **Universitas Teknologi Yogyakarta (UTY)**, Indone
 | :--- | :--- | :--- |
 | 🌐 [Personal Portfolio](https://ega-portfolio.netlify.app/) | Responsive CV website with multilingual content, light/dark themes, and interactive UI. | HTML · CSS · JavaScript |
 | 🖼️ [Image Processing Matrix Viewer](https://github.com/Hauzlyyy/image-processing-matrix-viewer) | A project for exploring image processing through pixel matrices. | Image Processing |
+| 👁️ [Digital Image Segmentation](https://github.com/Hauzlyyy/segmentasi-citra-digital) | Ten classical techniques for segmenting images by intensity, color, edges, and region similarity. Includes original outputs and documentation in Indonesian, English, and Simplified Chinese. | Python · OpenCV · NumPy · Matplotlib · scikit-image |
 | 🗺️ LifeAtlas (Private Project) | A private personal-planning web application with a destination catalogue, maps, and authentication. | Next.js · Supabase |
 | 📈 Telecom Churn Prediction | Academic experiments with perceptrons, activation functions, feature engineering, and model evaluation. | Python · NumPy · scikit-learn |
 | 🌱 Crop Dataset Classification | Academic experiments with Multi-Layer Perceptron models and different data splits. | Python · Neural Networks |
@@ -69,28 +78,42 @@ I'm an Informatics student at **Universitas Teknologi Yogyakarta (UTY)**, Indone
 ## 📊 GitHub Statistics
 
 <div align="center">
-  <a href="https://github.com/Hauzlyyy">
-    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hauzlyyy&show_icons=true&hide_border=true&bg_color=0F172A&title_color=7DD3FC&text_color=E0F2FE&icon_color=38BDF8" alt="GitHub statistics" />
-    <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hauzlyyy&layout=compact&hide_border=true&bg_color=0F172A&title_color=7DD3FC&text_color=E0F2FE" alt="Most used languages in visible repositories" />
-  </a>
-  <img width="75%" src="https://streak-stats.demolab.com?user=Hauzlyyy&hide_border=true&background=0F172A&ring=38BDF8&fire=7DD3FC&currStreakLabel=7DD3FC&currStreakNum=E0F2FE&sideNums=E0F2FE&sideLabels=BAE6FD&dates=94A3B8" alt="GitHub contribution streak" />
+  <p>
+    <a href="https://github.com/Hauzlyyy">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hauzlyyy&amp;show_icons=true&amp;card_width=410&amp;custom_title=GitHub%20Statistics&amp;bg_color=0F172A&amp;title_color=7DD3FC&amp;text_color=E0F2FE&amp;icon_color=38BDF8&amp;ring_color=38BDF8&amp;border_color=0369A1" />
+        <img width="356" src="https://github-readme-stats.vercel.app/api?username=Hauzlyyy&amp;show_icons=true&amp;card_width=410&amp;custom_title=GitHub%20Statistics&amp;bg_color=F0F9FF&amp;title_color=0369A1&amp;text_color=0F172A&amp;icon_color=0284C7&amp;ring_color=0284C7&amp;border_color=BAE6FD" alt="GitHub statistics" />
+      </picture>
+    </a>
+    <a href="https://github.com/Hauzlyyy?tab=repositories">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hauzlyyy&amp;layout=donut&amp;card_width=410&amp;bg_color=0F172A&amp;title_color=7DD3FC&amp;text_color=E0F2FE&amp;border_color=0369A1" />
+        <img width="356" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hauzlyyy&amp;layout=donut&amp;card_width=410&amp;bg_color=F0F9FF&amp;title_color=0369A1&amp;text_color=0F172A&amp;border_color=BAE6FD" alt="Most used languages in public repositories" />
+      </picture>
+    </a>
+  </p>
+  <p>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Hauzlyyy&amp;background=0F172A&amp;border=0369A1&amp;ring=38BDF8&amp;fire=7DD3FC&amp;currStreakLabel=7DD3FC&amp;currStreakNum=E0F2FE&amp;sideNums=E0F2FE&amp;sideLabels=BAE6FD&amp;dates=94A3B8" />
+      <img width="495" src="https://streak-stats.demolab.com?user=Hauzlyyy&amp;background=F0F9FF&amp;border=BAE6FD&amp;ring=0284C7&amp;fire=0369A1&amp;currStreakLabel=0369A1&amp;currStreakNum=0F172A&amp;sideNums=0F172A&amp;sideLabels=0369A1&amp;dates=334155" alt="GitHub contribution streak" />
+    </picture>
+  </p>
 </div>
 
 
-## 📈 Contribution Activity
+## 📈 Activity Graph
 
 <div align="center">
   <a href="https://github.com/Hauzlyyy?tab=overview">
-    <img
-      width="100%"
-      src="https://gitshine.com/graph?username=Hauzlyyy&bg_color=0F172A&color=7DD3FC&line=38BDF8&point=E0F2FE&area=true&area_color=0284C7&hide_border=true"
-      alt="GitHub Contribution Activity Graph"
-    />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://gitshine.com/graph?username=Hauzlyyy&amp;days=31&amp;hide_title=true&amp;radius=8&amp;bg_color=0F172A&amp;color=BAE6FD&amp;line=38BDF8&amp;point=7DD3FC&amp;area=true&amp;area_color=0284C7&amp;border_color=0369A1" />
+      <img width="100%" src="https://gitshine.com/graph?username=Hauzlyyy&amp;days=31&amp;hide_title=true&amp;radius=8&amp;bg_color=F0F9FF&amp;color=0369A1&amp;line=0284C7&amp;point=0369A1&amp;area=true&amp;area_color=7DD3FC&amp;border_color=BAE6FD" alt="Daily GitHub contributions over the past 31 days" />
+    </picture>
   </a>
 </div>
 
 
-## 🐍 Contribution Activity
+## 🐍 Snake Contribution Graph
 
 <div align="center">
   <picture>

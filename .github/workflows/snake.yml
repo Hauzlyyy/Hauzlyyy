@@ -18,18 +18,26 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Generate sky-blue contribution animations
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake.svg?color_snake=%230284C7&color_dots=%23E0F2FE,%23BAE6FD,%237DD3FC,%2338BDF8,%230369A1
-            dist/snake-dark.svg?palette=github-dark&color_snake=%237DD3FC&color_dots=%23161B22,%230C4A6E,%230369A1,%230EA5E9,%237DD3FC
+            dist/snake-dark.svg?palette=github-dark&color_snake=%23BAE6FD&color_dots=%230F172A,%230369A1,%230284C7,%2338BDF8,%237DD3FC
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Verify both SVGs contain animations
+        run: |
+          for animation in dist/snake.svg dist/snake-dark.svg; do
+            grep -q '<svg' "$animation"
+            grep -q '@keyframes' "$animation"
+          done
       - name: Publish generated SVGs to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+        uses: crazy-max/ghaction-github-pages@df5cc2bfa78282ded844b354faee141f06b41865 # v4
         with:
           target_branch: output
           build_dir: dist
+          jekyll: false
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
