@@ -89,16 +89,25 @@ I'm an Informatics student at **Universitas Teknologi Yogyakarta (UTY)**, Indone
   </a>
 </div>
 
-<!-- OPTIONAL: Enable the snake workflow first, then remove this comment wrapper.
-## 🐍 Contribution Snake
+
+## 🐍 Contribution Activity
+
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hauzlyyy/Hauzlyyy/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hauzlyyy/Hauzlyyy/output/snake.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/Hauzlyyy/Hauzlyyy/output/snake.svg" alt="Animated contribution snake" />
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Hauzlyyy/Hauzlyyy/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Hauzlyyy/Hauzlyyy/output/snake.svg" />
+    <img width="100%"
+      src="https://raw.githubusercontent.com/Hauzlyyy/Hauzlyyy/output/snake.svg"
+      alt="Sky Blue Contribution Snake" />
   </picture>
+
+  <p><i>Every contribution is a step toward progress.</i></p>
 </div>
--->
+
+---
+
 
 ## 🎯 Learning & Career Roadmap
 
