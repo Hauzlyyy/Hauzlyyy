@@ -76,11 +76,16 @@ I'm an Informatics student at **Universitas Teknologi Yogyakarta (UTY)**, Indone
   <img width="75%" src="https://streak-stats.demolab.com?user=Hauzlyyy&hide_border=true&background=0F172A&ring=38BDF8&fire=7DD3FC&currStreakLabel=7DD3FC&currStreakNum=E0F2FE&sideNums=E0F2FE&sideLabels=BAE6FD&dates=94A3B8" alt="GitHub contribution streak" />
 </div>
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
   <a href="https://github.com/Hauzlyyy?tab=overview">
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hauzlyyy&bg_color=0F172A&color=7DD3FC&line=38BDF8&point=E0F2FE&area=true&area_color=0284C7&hide_border=true" alt="GitHub contribution activity graph" />
+    <img
+      width="100%"
+      src="https://gitshine.com/graph?username=Hauzlyyy&bg_color=0F172A&color=7DD3FC&line=38BDF8&point=E0F2FE&area=true&area_color=0284C7&hide_border=true"
+      alt="GitHub Contribution Activity Graph"
+    />
   </a>
 </div>
 
