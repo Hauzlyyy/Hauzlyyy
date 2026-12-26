@@ -81,14 +81,14 @@ I'm an Informatics student at **Universitas Teknologi Yogyakarta (UTY)**, Indone
   <p>
     <a href="https://github.com/Hauzlyyy">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Hauzlyyy&amp;show_icons=true&amp;card_width=410&amp;custom_title=GitHub%20Statistics&amp;bg_color=0F172A&amp;title_color=7DD3FC&amp;text_color=E0F2FE&amp;icon_color=38BDF8&amp;ring_color=38BDF8&amp;border_color=0369A1" />
-        <img width="356" src="https://github-readme-stats.vercel.app/api?username=Hauzlyyy&amp;show_icons=true&amp;card_width=410&amp;custom_title=GitHub%20Statistics&amp;bg_color=F0F9FF&amp;title_color=0369A1&amp;text_color=0F172A&amp;icon_color=0284C7&amp;ring_color=0284C7&amp;border_color=BAE6FD" alt="GitHub statistics" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Hauzlyyy&amp;show_icons=true&amp;card_width=410&amp;custom_title=GitHub%20Statistics&amp;bg_color=0F172A&amp;title_color=7DD3FC&amp;text_color=E0F2FE&amp;icon_color=38BDF8&amp;ring_color=38BDF8&amp;border_color=0369A1" />
+        <img width="400" src="https://github-stats-extended.vercel.app/api?username=Hauzlyyy&amp;show_icons=true&amp;card_width=410&amp;custom_title=GitHub%20Statistics&amp;bg_color=F0F9FF&amp;title_color=0369A1&amp;text_color=0F172A&amp;icon_color=0284C7&amp;ring_color=0284C7&amp;border_color=BAE6FD" alt="GitHub statistics" />
       </picture>
     </a>
     <a href="https://github.com/Hauzlyyy?tab=repositories">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Hauzlyyy&amp;layout=donut&amp;card_width=410&amp;bg_color=0F172A&amp;title_color=7DD3FC&amp;text_color=E0F2FE&amp;border_color=0369A1" />
-        <img width="356" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hauzlyyy&amp;layout=donut&amp;card_width=410&amp;bg_color=F0F9FF&amp;title_color=0369A1&amp;text_color=0F172A&amp;border_color=BAE6FD" alt="Most used languages in public repositories" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Hauzlyyy&amp;layout=donut&amp;bg_color=0F172A&amp;title_color=7DD3FC&amp;text_color=E0F2FE&amp;border_color=0369A1" />
+        <img width="310" src="https://github-stats-extended.vercel.app/api/top-langs?username=Hauzlyyy&amp;layout=donut&amp;bg_color=F0F9FF&amp;title_color=0369A1&amp;text_color=0F172A&amp;border_color=BAE6FD" alt="Most used languages in public repositories" />
       </picture>
     </a>
   </p>
