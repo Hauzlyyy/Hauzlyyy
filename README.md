@@ -16,6 +16,8 @@
 
 ---
 
+[Featured projects](#featured-projects) · [Technologies](#technologies--tools) · [Contact](#connect-with-me)
+
 ## About Me
 
 I'm an Informatics student at **Universitas Teknologi Yogyakarta (UTY)**, Indonesia. I use Python to study how computers interpret images, from individual pixel values to the boundaries between objects.
@@ -63,17 +65,24 @@ I'm an Informatics student at **Universitas Teknologi Yogyakarta (UTY)**, Indone
 
 ## Featured Projects
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| [Personal Portfolio](https://ega-portfolio.netlify.app/) | An interactive CV in English, Indonesian, and Simplified Chinese, with light and dark themes. | HTML · CSS · JavaScript |
-| [Image Processing Matrix Viewer](https://github.com/Hauzlyyy/image-processing-matrix-viewer) | Compare binary, grayscale, and RGB images alongside their pixel matrices. | Python · Streamlit |
-| [Digital Image Segmentation](https://github.com/Hauzlyyy/segmentasi-citra-digital) | Compare 10 segmentation techniques across 29 output images, with guides in Indonesian, English, and Simplified Chinese. | Python · OpenCV · NumPy · Matplotlib · scikit-image |
-| LifeAtlas (Private Project) | A personal travel planner with a destination catalog, interactive maps, and user sign-in. | Next.js · Supabase |
-| Telecom Churn Prediction | Tests how feature selection and activation functions affect a perceptron's churn predictions. | Python · NumPy · scikit-learn |
-| Crop Dataset Classification | Compares multilayer perceptron performance across different training and test splits. | Python · Neural Networks |
-| QR Code Phishing Detection | Proposed study of how CNN and random forest models handle degraded QR images and unfamiliar URL domains. | Computer Vision · ML · Security |
+| Project | What you can try | Built with |
+| --- | --- | --- |
+| [LifeAtlas](https://github.com/Hauzlyyy/LifeAtlas-Public) | Plan a trip, explore a map and write journal entries with a fictional demo profile. | Next.js · TypeScript · MapLibre |
+| [Kidify](https://github.com/Hauzlyyy/kidify) | Enroll students, assign tutors and track installment payments offline. | Python · CustomTkinter · SQLite |
+| [Digital Image Segmentation](https://github.com/Hauzlyyy/segmentasi-citra-digital) | Compare 10 segmentation techniques across 29 output images. | Python · OpenCV · scikit-image |
+| [Image Processing & Matrix Viewer](https://github.com/Hauzlyyy/image-processing-matrix-viewer) | Inspect pixel values in binary, grayscale and RGB images and export matrices to CSV. | Python · Streamlit · NumPy |
+| [Web Kue Lebaran](https://github.com/Hauzlyyy/web_kue_lebaran) | Browse cookies, save favorites and try a simulated checkout. | Next.js · React · TypeScript |
+| [Personal Portfolio](https://ega-portfolio.netlify.app/) | Explore my work in English, Indonesian or Simplified Chinese. | HTML · CSS · JavaScript |
 
-*This selection includes public projects, private work, coursework, and a research proposal.*
+<details>
+<summary>Private work, coursework and research</summary>
+
+- **LifeAtlas** — A private travel planner with user sign-in and a destination catalog, built with Next.js and Supabase.
+- **Telecom Churn Prediction** — Tests how feature selection and activation functions affect a perceptron's churn predictions.
+- **Crop Dataset Classification** — Compares multilayer perceptron performance across training and test splits.
+- **QR Code Phishing Detection** — A research proposal comparing CNN and random forest models on degraded QR images and unfamiliar URL domains.
+
+</details>
 
 ## GitHub Statistics
 
